@@ -1,0 +1,5 @@
+fastapi[all]==0.95.0
+uvicorn==0.22.0
+sqlalchemy==1.4.47
+passlib==1.7.4
+bcrypt==3.2.0
